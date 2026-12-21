@@ -1,0 +1,3 @@
+# Runtime: Python standard library only.
+# Tests only:
+pytest

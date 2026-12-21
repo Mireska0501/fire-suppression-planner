@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fire-suppression-planner"
+version = "0.1.0"
+description = "Clean-agent / CO2 total-flooding sizing aid and audit checklist for data centres (design aid only)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+suppression-planner = "suppression_planner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
