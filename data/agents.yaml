@@ -1,0 +1,52 @@
+# Agent property data — EXAMPLE / TYPICAL VALUES ONLY.
+#
+# These numbers are labelled examples for study and screening calculations.
+# They are NOT certified data. Before any real design, confirm every value
+# against the agent manufacturer's data sheet and the edition of
+# NFPA 2001 / ISO 14520 (and local codes) that applies to the project.
+# Specific volume depends on temperature (and pressure); the reference
+# temperature below is the temperature at which the listed specific
+# volume applies. The planner corrects specific volume for temperature
+# with the ideal-gas ratio — an approximation, not a substitute for the
+# manufacturer's tables.
+#
+# Design concentration: the default is a typical value inside the
+# example range. The correct concentration depends on the fuel / hazard
+# class and must be taken from the standard for that hazard.
+agents:
+  co2:
+    display_name: Carbon dioxide (CO2)
+    family: co2
+    specific_volume_m3_per_kg: 0.56
+    reference_temperature_c: 21
+    design_concentration_default_pct: 34.0
+    design_concentration_min_pct: 34.0
+    design_concentration_max_pct: 50.0
+    minimum_extinguishing_concentration_pct: 34.0
+    discharge_time_limit_s: 60
+    default_cylinder_kg: 45.0
+    occupied_space_note: LETHAL at design concentration. CO2 total flooding must not be used in normally occupied spaces without the safeguards in NFPA 12 / ISO 6183 (pre-discharge alarm, time delay, evacuation, lock-off).
+  fk-5-1-12:
+    display_name: FK-5-1-12 (Novec 1230 type clean agent)
+    family: clean_agent
+    specific_volume_m3_per_kg: 0.0719
+    reference_temperature_c: 20
+    design_concentration_default_pct: 5.6
+    design_concentration_min_pct: 4.5
+    design_concentration_max_pct: 6.0
+    minimum_extinguishing_concentration_pct: 4.5
+    discharge_time_limit_s: 10
+    default_cylinder_kg: 50.0
+    occupied_space_note: Safe for occupied spaces only at or below the NOAEL-based maximum use concentration for the applicable standard; verify against the manufacturer's data.
+  hfc-227ea:
+    display_name: HFC-227ea (FM-200 type clean agent)
+    family: clean_agent
+    specific_volume_m3_per_kg: 0.1373
+    reference_temperature_c: 20
+    design_concentration_default_pct: 7.0
+    design_concentration_min_pct: 6.25
+    design_concentration_max_pct: 9.0
+    minimum_extinguishing_concentration_pct: 6.25
+    discharge_time_limit_s: 10
+    default_cylinder_kg: 50.0
+    occupied_space_note: Safe for occupied spaces only at or below the NOAEL-based maximum use concentration for the applicable standard; verify against the manufacturer's data.
